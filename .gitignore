@@ -1,0 +1,5 @@
+node_modules/
+.env
+dist/
+backend-week3/uploads/*
+!backend-week3/uploads/.gitkeep
